@@ -1,5 +1,7 @@
 # Context Mode
 
+> 🌐 **English** · [Türkçe](README.tr.md)
+
 **A free, local plugin for 11 coding agents. It keeps tool output out of your agent's context window and keeps all usage data on your machine. The plugin is free forever.**
 
 Agents installing this repo: read [install.md](install.md).
@@ -604,7 +606,9 @@ In OpenCode, its own permission rules check each contextmode tool call. In Claud
 When one Claude Code settings file fails to parse, the rules of the other files still apply, and `ctx_doctor` names that file.
 What the plugin stores, where, and how to delete it: [Privacy](https://contextmode.ai/docs/engine/privacy?utm_source=github&utm_medium=readme&utm_content=privacy).
 
-## Context Mode Gateway
+## Context Mode
+
+> 🌐 **English** · [Türkçe](README.tr.md) Gateway
 
 The plugin works on tool output, on your machine, and it is complete on its own. Context Mode Gateway is a separate hosted service with its own account and subscription. It works on every request, across all your agents. Its 11 features, the full list: Context Saving, Recall, Memory, Skills, Search, Session resume, Active Context, Instructions, Protect, Prompt caching, Live and Analytics.
 Add the Gateway when you want savings on every request, memory across sessions and agents, or cost reports for a team. For one project on one machine, the plugin covers the job. The two work together: [Gateway guide](https://contextmode.ai/docs/engine/gateway?utm_source=github&utm_medium=readme&utm_content=gateway).
